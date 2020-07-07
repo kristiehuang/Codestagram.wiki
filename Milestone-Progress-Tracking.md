@@ -2,10 +2,10 @@
 + Deploy & configure Parse Server on Heroku & set up Parse dashboard (don't quite understand it though)
 
 #### Day 2, Tuesday
-+  User can sign up to create a new account using Parse authentication
-+  User can log in and log out of his or her account
-+  The current signed in user is persisted across app restarts
-+  (optional) Style the login page to look like the real Instagram login page.
++ User can sign up to create a new account using Parse authentication
++ User can log in and log out of his or her account
++ The current signed in user is persisted across app restarts
++ (optional) Style the login page to look like the real Instagram login page.
 
 #### Day 3, Wednesday
 *  User can take a photo, add a caption, and post it to "Instagram"
