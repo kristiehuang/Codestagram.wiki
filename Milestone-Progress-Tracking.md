@@ -9,17 +9,13 @@
 
 #### Day 3, Wednesday
 *  User can take a photo, add a caption, and post it to "Instagram"
+*  Run your app on your phone and use the camera to take the photo
+
+#### Day 4, Thursday
 *  User can view the last 20 posts submitted to "Instagram"
 *  User can pull to refresh the last 20 posts submitted to "Instagram"
 *  User can tap a post to view post details, including timestamp and caption.
-
-#### Day 4, Thursday
-*  Run your app on your phone and use the camera to take the photo
 *  Style the feed to look like the real Instagram feed.
-* User Profiles:
-  * Allow the logged in user to add a profile photo
-  * Display the profile photo with each post
-  * Tapping on a post's username or profile photo goes to that user's profile page
 *  Show the username and creation time for each post
 
 #### Day 5, Friday
@@ -27,6 +23,9 @@
 *  User can load more posts once he or she reaches the bottom of the feed using infinite scrolling.
 *  After the user submits a new post, show a progress HUD while the post is being uploaded to Parse
 * User Profiles:
+  * Allow the logged in user to add a profile photo
+  * Display the profile photo with each post
+  * Tapping on a post's username or profile photo goes to that user's profile page
   * User can comment on a post and see all comments for each post in the post details screen.
   * User can like a post and see number of likes for each post in the post details screen.
   * Implement a custom camera view.
